@@ -15,7 +15,7 @@
 <script>
 const c=document.getElementById('c'),ctx=c.getContext('2d');let mode='solo',raf=0,mouse={x:0,y:0},last=0;
 function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',resize);resize();
-const W=3200,H=2200,colors=['#ff6b6b','#ffd166','#06d6a0','#4cc9f0','#c77dff','#f78c6b','#90be6d','#f15bb5'];
+let W=3200,H=2200;const colors=['#ff6b6b','#ffd166','#06d6a0','#4cc9f0','#c77dff','#f78c6b','#90be6d','#f15bb5'];
 let player,bots=[],foods=[],cam={x:W/2,y:H/2},socket=null,me=null,players={},onlineFoods=[];
 const rand=(a,b)=>Math.random()*(b-a)+a,dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),radius=m=>Math.sqrt(m)*4.4;
 function food(){return{x:rand(25,W-25),y:rand(25,H-25),r:rand(3,6),color:colors[Math.floor(Math.random()*colors.length)],mass:1}}
