@@ -1,2 +1,3 @@
-# Agar.io
-Game multiplayer
+# Agar World
+
+Projeto do jogo Agar World. Em construção.
